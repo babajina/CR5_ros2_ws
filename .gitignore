@@ -1,0 +1,21 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+
+# 嵌入式 Git 子仓库
+src/cam_control/FastSAM/
+src/cr5_control/cr5_control/TCP_IP_Python_V3/
+
+# 生成数据 / 二进制文件
+*.npy
+*.npz
+*.png
+*.jpg
+*.STL
+output/
+handeye_data/
+handeye_result/

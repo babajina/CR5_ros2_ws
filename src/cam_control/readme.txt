@@ -1,0 +1,1 @@
+cam_control直接在conda环境下运行，不进行编译
